@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=https://api.gitbook.com/gitbook-docs.yaml
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+site:
+  title: XOOPS gwReports Tutorial
+  structure:
+    - type: space
+      key: space-gwreports-tutorial
+      title: XOOPS gwReports Tutorial
+      path: gwreports-tutorial
+      default: true
+      content:
+        directory: ./
